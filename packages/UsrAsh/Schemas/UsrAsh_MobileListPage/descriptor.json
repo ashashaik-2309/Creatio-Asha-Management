@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "d65f3ff6-4a0a-46de-a11b-bf2707b87a8f",
+    "Name": "UsrAsh_MobileListPage",
+    "ModifiedOnUtc": "\/Date(1796807893000)\/",
+    "Parent": {
+      "UId": "011e7dda-a763-4535-9b9a-e09eddd047be",
+      "Name": "BaseMobileListTemplate"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Ash management mobile list page",
+    "DependsOn": []
+  }
+}

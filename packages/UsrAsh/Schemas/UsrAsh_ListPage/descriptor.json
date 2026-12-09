@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "30b08973-78af-4529-98d5-0fbe749ffeda",
+    "Name": "UsrAsh_ListPage",
+    "ModifiedOnUtc": "\/Date(1796807893000)\/",
+    "Parent": {
+      "UId": "b7b898d0-8c77-4953-c097-23fa6800da02",
+      "Name": "ListPageV3Template"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Ash management list page",
+    "DependsOn": []
+  }
+}

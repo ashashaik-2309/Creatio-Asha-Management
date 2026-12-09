@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "a668bc97-1f47-43b7-bb1a-bf3ce4fdb9e1",
+    "Name": "UsrAsh",
+    "ModifiedOnUtc": "\/Date(1796807893000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Ash management",
+    "DependsOn": []
+  }
+}

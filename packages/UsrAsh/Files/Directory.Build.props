@@ -1,0 +1,5 @@
+<Project>
+	<ItemGroup Label="Entity Files" Condition="'$(PkgPath)' != ''">
+		<Compile Include="$(PkgPath)/UsrAsh/Schemas/UsrAsh/UsrAsh.cs" Condition="Exists('$(PkgPath)/UsrAsh/Schemas/UsrAsh/UsrAsh.cs')" />
+	</ItemGroup>
+</Project>

@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "e78cfafd-be83-48f8-9510-9953d296c7eb",
+    "Name": "UsrAsh_Detail",
+    "ModifiedOnUtc": "\/Date(1796807893000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Ash management detail",
+    "DependsOn": []
+  }
+}

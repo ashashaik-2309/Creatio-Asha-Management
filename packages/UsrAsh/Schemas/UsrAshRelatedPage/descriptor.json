@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "bb252949-ee13-49d8-93ba-7426c0eb3167",
+    "Name": "UsrAshRelatedPage",
+    "ModifiedOnUtc": "\/Date(1796807893000)\/",
+    "ManagerName": "AddonSchemaManager",
+    "Caption": "Ash management (Page settings)",
+    "DependsOn": []
+  }
+}

@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "abf66f4d-9e28-441c-9cde-febafced2af1",
+    "Name": "UsrAshMobileRelatedPage",
+    "ModifiedOnUtc": "\/Date(1796807893000)\/",
+    "ManagerName": "AddonSchemaManager",
+    "Caption": "Ash management (Mobile page settings)",
+    "DependsOn": []
+  }
+}
