@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "ee390049-dc78-46b3-b75b-f09ad0f1e636",
+    "Name": "UsrTrafficLight",
+    "ModifiedOnUtc": "\/Date(1796903688000)\/",
+    "Parent": {
+      "UId": "2aecdb97-990e-4c17-96f4-240ca6531c84",
+      "Name": "Lookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "TrafficLight"
+  }
+}
