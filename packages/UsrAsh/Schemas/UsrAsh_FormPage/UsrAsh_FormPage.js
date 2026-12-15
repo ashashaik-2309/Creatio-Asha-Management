@@ -112,6 +112,24 @@ define("UsrAsh_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEMA_
 			},
 			{
 				"operation": "insert",
+				"name": "TicketPrice",
+				"values": {
+					"layoutConfig": {
+						"column": 1,
+						"colSpan": 1,
+						"row": 5,
+						"rowSpan": 1
+					},
+					"type": "crt.NumberInput",
+					"label": "$Resources.Strings.PDS_UsrAshTicketPrice_wd8tq92",
+					"control": "$PDS_UsrAshTicketPrice_wd8tq92"
+				},
+				"parentName": "SideAreaProfileContainer",
+				"propertyName": "items",
+				"index": 4
+			},
+			{
+				"operation": "insert",
 				"name": "Length",
 				"values": {
 					"layoutConfig": {
@@ -456,6 +474,11 @@ define("UsrAsh_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEMA_
 					},
 					"Catergories_List_Items_Predefined_Filter": {
 						"value": null
+					},
+					"PDS_UsrAshTicketPrice_wd8tq92": {
+						"modelConfig": {
+							"path": "PDS.UsrAshTicketPrice"
+						}
 					}
 				}
 			},

@@ -157,6 +157,14 @@
     "FB5": 4
   }
 }
++ MetaData.Schema.D2 {
+  "UId": "cf1559b1-00d0-0bca-c454-88df5338b5f5",
+  "A2": "UsrAshTicketPrice",
+  "A3": "a668bc97-1f47-43b7-bb1a-bf3ce4fdb9e1",
+  "A4": "a668bc97-1f47-43b7-bb1a-bf3ce4fdb9e1",
+  "A5": "1154c3ad-60a9-4e5e-a248-3ae4a89885ae",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
 ~ MetaData.Schema.D2 [
   "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
   "e80190a5-03b2-4095-90f7-a193a960adee",
@@ -175,7 +183,8 @@
   "bfb3190e-e977-e84a-3552-bf8ebb70f4ab",
   "3da04419-555b-06fb-0a3f-8e4cd3d9af38",
   "05198616-bf5a-d541-c9ce-5931229240ce",
-  "7e2fbc80-9370-08e8-cf60-c774d00e1a2c"
+  "7e2fbc80-9370-08e8-cf60-c774d00e1a2c",
+  "cf1559b1-00d0-0bca-c454-88df5338b5f5"
 ]
 = MetaData.Schema.D20.A2 "UsrAshEvents"
 + MetaData.Schema.D20.FA1 false

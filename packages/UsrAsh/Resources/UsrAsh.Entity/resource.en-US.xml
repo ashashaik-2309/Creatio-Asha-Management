@@ -12,6 +12,7 @@
 			<Item Name="Columns.UsrAshPassangerCount.Caption" Value="Passanger count" />
 			<Item Name="Columns.UsrAshPrice.Caption" Value="Price per day, USD" />
 			<Item Name="Columns.UsrAshStatus.Caption" Value="Status" />
+			<Item Name="Columns.UsrAshTicketPrice.Caption" Value="Ticket price" />
 			<Item Name="Columns.UsrAshYachtNumber.Caption" Value="Yacht Number" />
 			<Item Name="Columns.UsrComment.Caption" Value="Comment" />
 			<Item Name="Columns.UsrName.Caption" Value="Name" />
