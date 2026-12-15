@@ -8,7 +8,7 @@
       "Name": "BaseMobileListTemplate"
     },
     "ManagerName": "ClientUnitSchemaManager",
-    "Caption": "Ash management mobile list page",
+    "Caption": "Yacht mobile list page",
     "DependsOn": []
   }
 }

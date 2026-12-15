@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "dc3d393b-0681-4604-a628-3c0c514ccd25",
+    "Name": "UsrStatuses",
+    "ModifiedOnUtc": "\/Date(1797246044000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Statuses"
+  }
+}

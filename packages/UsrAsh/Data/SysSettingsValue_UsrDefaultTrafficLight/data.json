@@ -1,0 +1,21 @@
+﻿{
+  "PackageData": [
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "f847b832-6ef8-4167-b97d-a13074b0eaa0"
+        },
+        {
+          "SchemaColumnUId": "0fde6f1e-22c5-48c7-9c89-6f0031e270de",
+          "Value": "61094958-5a48-4a3a-8bf7-7030e5e8c94b",
+          "DisplayValue": "UsrDefaultTrafficLight"
+        },
+        {
+          "SchemaColumnUId": "af6013ce-7387-4619-b4f4-30c4276fcfac",
+          "Value": "Green"
+        }
+      ]
+    }
+  ]
+}

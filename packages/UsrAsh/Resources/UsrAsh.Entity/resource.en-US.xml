@@ -2,7 +2,18 @@
 <Resources Culture="en-US">
 	<Group Type="String">
 		<Items>
-			<Item Name="Caption" Value="Ash management" />
+			<Item Name="Caption" Value="Yacht" />
+			<Item Name="Columns.UsrAshCaptain.Caption" Value="Captain" />
+			<Item Name="Columns.UsrAshCrewCount.Caption" Value="Crew count" />
+			<Item Name="Columns.UsrAshDriveType.Caption" Value="Drive type" />
+			<Item Name="Columns.UsrAshImage.Caption" Value="Image" />
+			<Item Name="Columns.UsrAshLength.Caption" Value="Length" />
+			<Item Name="Columns.UsrAshManager.Caption" Value="Manager" />
+			<Item Name="Columns.UsrAshPassangerCount.Caption" Value="Passanger count" />
+			<Item Name="Columns.UsrAshPrice.Caption" Value="Price per day, USD" />
+			<Item Name="Columns.UsrAshStatus.Caption" Value="Status" />
+			<Item Name="Columns.UsrAshYachtNumber.Caption" Value="Yacht Number" />
+			<Item Name="Columns.UsrComment.Caption" Value="Comment" />
 			<Item Name="Columns.UsrName.Caption" Value="Name" />
 		</Items>
 	</Group>

@@ -2,7 +2,12 @@
 <Resources Culture="en-US">
 	<Group Type="String">
 		<Items>
-			<Item Name="Caption" Value="Ash management form page" />
+			<Item Name="Caption" Value="Yacht form page" />
+			<Item Name="LocalizableStrings.Catergories_label.Value" Value="Catergories" />
+			<Item Name="LocalizableStrings.addRecord_26nfx76_caption.Value" Value="Add new" />
+			<Item Name="LocalizableStrings.addRecord_6tm9qvz_caption.Value" Value="Add new" />
+			<Item Name="LocalizableStrings.addRecord_ok61gyc_caption.Value" Value="Add new" />
+			<Item Name="LocalizableStrings.addRecord_rk77ptq_caption.Value" Value="Add new" />
 		</Items>
 	</Group>
 </Resources>

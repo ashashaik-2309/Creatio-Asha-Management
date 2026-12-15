@@ -1,0 +1,35 @@
+{
+  "Descriptor": {
+    "UId": "0406ad43-2498-4f65-8e5d-db9552b2ab73",
+    "Name": "Lookup_UsrTrafficLight",
+    "ModifiedOnUtc": "/Date(1796979154000)/",
+    "InstallType": 0,
+    "Schema": {
+      "UId": "2aecdb97-990e-4c17-96f4-240ca6531c84",
+      "Name": "Lookup"
+    },
+    "Columns": [
+      {
+        "ColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+        "IsForceUpdate": false,
+        "IsKey": true,
+        "ColumnName": "Id",
+        "DataTypeValueUId": "23018567-a13c-4320-8687-fd6f9e3699bd"
+      },
+      {
+        "ColumnUId": "547bff8d-f717-4316-846c-3ff1f0e36e6e",
+        "IsForceUpdate": false,
+        "IsKey": false,
+        "ColumnName": "Name",
+        "DataTypeValueUId": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+      },
+      {
+        "ColumnUId": "91bcbbaa-7f66-4cbf-9de4-9170da8b8d4b",
+        "IsForceUpdate": false,
+        "IsKey": false,
+        "ColumnName": "SysEntitySchemaUId",
+        "DataTypeValueUId": "23018567-a13c-4320-8687-fd6f9e3699bd"
+      }
+    ]
+  }
+}

@@ -1,5 +1,11 @@
 <Project>
 	<ItemGroup Label="Entity Files" Condition="'$(PkgPath)' != ''">
 		<Compile Include="$(PkgPath)/UsrAsh/Schemas/UsrAsh/UsrAsh.cs" Condition="Exists('$(PkgPath)/UsrAsh/Schemas/UsrAsh/UsrAsh.cs')" />
+		<Compile Include="$(PkgPath)/UsrAsh/Schemas/UsrAshCategoryInYacht/UsrAshCategoryInYacht.cs" Condition="Exists('$(PkgPath)/UsrAsh/Schemas/UsrAshCategoryInYacht/UsrAshCategoryInYacht.cs')" />
+		<Compile Include="$(PkgPath)/UsrAsh/Schemas/UsrAshYachtCategory/UsrAshYachtCategory.cs" Condition="Exists('$(PkgPath)/UsrAsh/Schemas/UsrAshYachtCategory/UsrAshYachtCategory.cs')" />
+		<Compile Include="$(PkgPath)/UsrAsh/Schemas/UsrDriveType/UsrDriveType.cs" Condition="Exists('$(PkgPath)/UsrAsh/Schemas/UsrDriveType/UsrDriveType.cs')" />
+		<Compile Include="$(PkgPath)/UsrAsh/Schemas/UsrStatuses/UsrStatuses.cs" Condition="Exists('$(PkgPath)/UsrAsh/Schemas/UsrStatuses/UsrStatuses.cs')" />
+		<Compile Include="$(PkgPath)/UsrAsh/Schemas/UsrTrafficLight/UsrTrafficLight.cs" Condition="Exists('$(PkgPath)/UsrAsh/Schemas/UsrTrafficLight/UsrTrafficLight.cs')" />
+		<Compile Include="$(PkgPath)/UsrAsh/Schemas/UsrVwContactAgeDays/UsrVwContactAgeDays.cs" Condition="Exists('$(PkgPath)/UsrAsh/Schemas/UsrVwContactAgeDays/UsrVwContactAgeDays.cs')" />
 	</ItemGroup>
 </Project>

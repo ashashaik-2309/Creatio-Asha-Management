@@ -2,8 +2,8 @@
 <Resources Culture="en-US">
 	<Group Type="String">
 		<Items>
-			<Item Name="Caption" Value="Ash management mobile list page" />
-			<Item Name="LocalizableStrings.DefaultPageTitle.Value" Value="Ash management" />
+			<Item Name="Caption" Value="Yacht mobile list page" />
+			<Item Name="LocalizableStrings.DefaultPageTitle.Value" Value="Yacht" />
 		</Items>
 	</Group>
 </Resources>

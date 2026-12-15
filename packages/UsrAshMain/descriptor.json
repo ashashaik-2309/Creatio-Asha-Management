@@ -1,0 +1,19 @@
+﻿{
+  "Descriptor": {
+    "UId": "cca94362-56e3-4d0a-b4bd-c2c26cbc1409",
+    "Name": "UsrAshMain",
+    "Type": 1,
+    "InstallBehavior": 1,
+    "ModifiedOnUtc": "\/Date(1797224077000)\/",
+    "Maintainer": "Customer",
+    "ProjectPath": "Files/UsrAshMain.csproj",
+    "DependsOn": [
+      {
+        "UId": "2ecba2bd-b810-47a5-a1b1-08c888529d6c",
+        "PackageVersion": "7.8.0",
+        "Name": "CrtCustomer360App",
+        "Type": 1
+      }
+    ]
+  }
+}

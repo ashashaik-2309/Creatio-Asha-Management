@@ -2,7 +2,7 @@
 <Resources Culture="en-US">
 	<Group Type="String">
 		<Items>
-			<Item Name="Caption" Value="Ash management mobile form page" />
+			<Item Name="Caption" Value="Yacht mobile form page" />
 		</Items>
 	</Group>
 </Resources>
