@@ -1,0 +1,68 @@
+= MetaData.Schema.UId "c172fe7d-2472-460a-b0a7-b6031555e661"
+= MetaData.Schema.A2 "UsrYachtLibraryServiceInput"
+= MetaData.Schema.A5 "1154c3ad-60a9-4e5e-a248-3ae4a89885ae"
++ MetaData.Schema.B2 {
+  "UId": "92528ef6-ee21-b02f-2f50-86b96e02d957",
+  "A2": "addRecord_8xlpi1n_caption",
+  "A3": "c172fe7d-2472-460a-b0a7-b6031555e661",
+  "A4": "c172fe7d-2472-460a-b0a7-b6031555e661",
+  "A5": "1154c3ad-60a9-4e5e-a248-3ae4a89885ae"
+}
++ MetaData.Schema.B2 {
+  "UId": "884c81c1-6c46-2df5-f80f-197a485ed734",
+  "A2": "PageTitle_caption",
+  "A3": "c172fe7d-2472-460a-b0a7-b6031555e661",
+  "A4": "c172fe7d-2472-460a-b0a7-b6031555e661",
+  "A5": "1154c3ad-60a9-4e5e-a248-3ae4a89885ae"
+}
+= MetaData.Schema.B2.["ec6cab03-1f08-4d53-9ca9-7a76f4b90b87"].A4 "c172fe7d-2472-460a-b0a7-b6031555e661"
+= MetaData.Schema.B2.["7ef16282-5424-f01b-7256-9b04a007dc3b"].A4 "c172fe7d-2472-460a-b0a7-b6031555e661"
+= MetaData.Schema.B2.["0011a5bb-3302-742c-a621-c833f2ec8174"].A4 "c172fe7d-2472-460a-b0a7-b6031555e661"
+= MetaData.Schema.B2.["67995f5e-d70a-e2a3-5494-a22737ff9c44"].A4 "c172fe7d-2472-460a-b0a7-b6031555e661"
+= MetaData.Schema.B2.["be578da5-5d7d-ab2f-1e20-3e60b2942dd8"].A4 "c172fe7d-2472-460a-b0a7-b6031555e661"
+- MetaData.Schema.B2.["3e977072-67fa-588e-d554-1d5c45e71ae9"]
+- MetaData.Schema.B2.["231defdf-a768-e23a-fb30-1af82d65f9f9"]
+~ MetaData.Schema.B2 [
+  "92528ef6-ee21-b02f-2f50-86b96e02d957",
+  "884c81c1-6c46-2df5-f80f-197a485ed734",
+  "ec6cab03-1f08-4d53-9ca9-7a76f4b90b87",
+  "7ef16282-5424-f01b-7256-9b04a007dc3b",
+  "0011a5bb-3302-742c-a621-c833f2ec8174",
+  "67995f5e-d70a-e2a3-5494-a22737ff9c44",
+  "be578da5-5d7d-ab2f-1e20-3e60b2942dd8"
+]
+= MetaData.Schema.B6 "20b4327a-47ee-4e61-80a3-bac2d1423ecb"
+= MetaData.Schema.B8 "10.2.1167.0"
+= MetaData.Schema.HD1 "ecdcc8ff-272c-4957-9381-7d74ce17e140"
++ MetaData.Schema.HD15 1
+= MetaData.Schema.HD6 "define('{0}Structure', ['{0}Resources'], function(resources) {{return {{schemaUId:'{2}',schemaName:'{3}',parentSchemaUId:'{4}',extendParent:{5},type:Terrasoft.SchemaType.ANGULAR_SCHEMA,entitySchema:'',name:'',extend:'Terrasoft.model.BaseViewModel',schema:{{leftPanel:[],rightPanel:[],actions:[],analytics:[]}},methods:{{}},controlsConfig:{{}},customBindings:{{}},bindings:{{}},parameters:{{}},schemaVersion:1,optionalProperties:{{}},schemaDifferences:function(){{\n{1}\n}}}};}});"
++ MetaData.Schema.HD11 {
+  "BL1": "Terrasoft.Core.ClientUnitSchemaParameter",
+  "UId": "5949c648-384a-23f3-50c9-8225c1c20eec",
+  "A2": "UsrDriveType",
+  "A3": "c172fe7d-2472-460a-b0a7-b6031555e661",
+  "A4": "c172fe7d-2472-460a-b0a7-b6031555e661",
+  "L1": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "L8": {},
+  "L9": "240d0cda-b5a8-4333-b814-f4a317d44b1f",
+  "L11": false
+}
++ MetaData.Schema.HD11 {
+  "BL1": "Terrasoft.Core.ClientUnitSchemaParameter",
+  "UId": "4b4dff98-c655-a3e5-fb7a-c4b8bd38a2c3",
+  "A2": "UsrMaxPassengerCount",
+  "A3": "c172fe7d-2472-460a-b0a7-b6031555e661",
+  "A4": "c172fe7d-2472-460a-b0a7-b6031555e661",
+  "L1": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0",
+  "L8": {},
+  "L11": false
+}
+~ MetaData.Schema.HD11 [
+  "5949c648-384a-23f3-50c9-8225c1c20eec",
+  "4b4dff98-c655-a3e5-fb7a-c4b8bd38a2c3"
+]
+- MetaData.Schema.HD2
+- MetaData.Schema.HD9
+- MetaData.Schema.HD10
+- MetaData.Schema.B7
++ MetaData.Schema.B7 false

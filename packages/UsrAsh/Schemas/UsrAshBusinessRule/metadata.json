@@ -1,0 +1,144 @@
+﻿{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "AddonSchemaManager",
+      "UId": "d004e6e0-7354-43cf-b503-9d0694094adc",
+      "A2": "UsrAshBusinessRule",
+      "A5": "1154c3ad-60a9-4e5e-a248-3ae4a89885ae",
+      "B1": [],
+      "B2": [],
+      "B3": [],
+      "B6": "20b4327a-47ee-4e61-80a3-bac2d1423ecb",
+      "B8": "10.2.1167.0",
+      "AD1": "a668bc97-1f47-43b7-bb1a-bf3ce4fdb9e1",
+      "AD2": "EntitySchemaManager",
+      "AD3": "BusinessRule",
+      "AD5": "3a2d6f51-1bfc-4c17-aacb-b53de4866b7c",
+      "AD4": {
+        "JI0": "Terrasoft.Core.BusinessRules.BusinessRules",
+        "BRS1": [
+          {
+            "JI0": "Terrasoft.Core.BusinessRules.BusinessRule",
+            "UId": "2da59f77-c174-2b6a-5308-b0bbd25ee605",
+            "BR1": [
+              {
+                "JI0": "Terrasoft.Core.BusinessRules.Models.BusinessRuleCase",
+                "UId": "91c125e5-8843-1363-abb3-ea135bd3dc18",
+                "BRC2": [
+                  {
+                    "JI0": "Terrasoft.Core.BusinessRules.Models.Actions.BusinessRuleActionSetValues",
+                    "UId": "38be1fc4-6070-4ed4-c982-ef8403712ae6",
+                    "BSVS1": [
+                      {
+                        "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleSetValueItem",
+                        "UId": "c52de500-0fe5-88ca-8b80-a36491034332",
+                        "BRA2": {
+                          "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleAttributeExpression",
+                          "UId": "dfb5f159-6b36-7c4f-6c98-c7e500dbe062",
+                          "BRE1": "Integer",
+                          "BRE2": "AttributeValue",
+                          "BRX1": "UsrAshTicketPrice",
+                          "BRX2": "null"
+                        },
+                        "BRA3": {
+                          "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleFormulaExpression",
+                          "UId": "db23625c-1fd2-fb55-7d14-d60aecf7fec3",
+                          "BRE2": "Formula",
+                          "BRF1": [
+                            {
+                              "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.ParameterMapping",
+                              "UId": "72d4fac6-330e-21ff-50a1-966f6dc29822",
+                              "BRP1": "UsrAshIdParameter",
+                              "BRP2": {
+                                "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleAttributeExpression",
+                                "UId": "82f9a247-d22e-3ed7-7bae-1565b83e7e98",
+                                "BRE2": "AttributeValue",
+                                "BRX1": "Id"
+                              }
+                            },
+                            {
+                              "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.ParameterMapping",
+                              "UId": "d46868ac-a38e-8947-806f-34ef97be0d4a",
+                              "BRP1": "UsrAshfieldValuesParameter",
+                              "BRP2": {
+                                "JI0": "Terrasoft.Core.BusinessRules.Models.Expressions.BusinessRuleContextExpression",
+                                "UId": "0a7c5d47-f57b-b8a7-7c6c-8e4d86856066"
+                              }
+                            }
+                          ],
+                          "BRF2": {
+                            "UId": "b2b62df0-31e5-62d4-7358-541c3255fcca",
+                            "A2": "",
+                            "BSA1": "PowerFx",
+                            "BSA2": "#UsrAshRecord.UsrAshPrice#/#UsrAshRecord.UsrAshPassangerCount#",
+                            "BSA3": "Text",
+                            "BSA4": [
+                              {
+                                "BSB1": "Terrasoft.Core.ExpressionEngine.Schema.Variables.ExpressionSchemaVariable",
+                                "UId": "3c9fef7d-4736-1b2d-b9e2-14448dcbee0e",
+                                "A2": "UsrAshRecord",
+                                "BSD1": "Record",
+                                "BSD3": "Lookup",
+                                "BSD2": {
+                                  "BSB1": "Terrasoft.Core.ExpressionEngine.Schema.Variables.ExpressionSchemaRecordVariableConfig",
+                                  "UId": "287229e1-72a1-9401-1473-fcc36a3764f4",
+                                  "A2": "VariableConfig",
+                                  "BSE1": "UsrAsh",
+                                  "BSF2": {
+                                    "BSG1": "Parameter",
+                                    "BSG2": "UsrAshIdParameter"
+                                  },
+                                  "BSF4": {
+                                    "BSG1": "Parameter",
+                                    "BSG2": "UsrAshfieldValuesParameter"
+                                  },
+                                  "BSF3": []
+                                }
+                              }
+                            ],
+                            "BSA5": [
+                              {
+                                "BSB1": "Terrasoft.Core.ExpressionEngine.Schema.Parameters.ExpressionSchemaParameter",
+                                "UId": "d8838254-6c9e-685e-6107-571a46e28ce4",
+                                "A2": "UsrAshIdParameter",
+                                "BSC2": "Guid"
+                              },
+                              {
+                                "BSB1": "Terrasoft.Core.ExpressionEngine.Schema.Parameters.ExpressionSchemaParameter",
+                                "UId": "f7bc6927-8505-0ab1-2dbf-9bfc1e7ff57a",
+                                "A2": "UsrAshfieldValuesParameter",
+                                "BSC2": "Text"
+                              }
+                            ]
+                          }
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "BR2": [
+              {
+                "JI0": "Terrasoft.Core.BusinessRules.Models.Trigger",
+                "UId": "cbad62ce-2760-954c-82cc-d2174e428e0c",
+                "BRT2": 2
+              },
+              {
+                "JI0": "Terrasoft.Core.BusinessRules.Models.Trigger",
+                "UId": "d242e550-4d56-8118-fd52-0955c56bd7c0",
+                "BRT1": "UsrAshPrice"
+              },
+              {
+                "JI0": "Terrasoft.Core.BusinessRules.Models.Trigger",
+                "UId": "f14380d6-d9a0-ef2e-f0ab-0cbf9f96071b",
+                "BRT1": "UsrAshPassangerCount"
+              }
+            ],
+            "BR3": "BusinessRule_1a1494b"
+          }
+        ]
+      }
+    }
+  }
+}

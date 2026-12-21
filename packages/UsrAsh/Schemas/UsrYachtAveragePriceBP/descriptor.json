@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "87bdc931-4d81-4c9b-a140-3b50052ffd10",
+    "Name": "UsrYachtAveragePriceBP",
+    "ModifiedOnUtc": "\/Date(1797493037000)\/",
+    "Parent": {
+      "UId": "ecdcc8ff-272c-4957-9381-7d74ce17e140",
+      "Name": "BaseMiniPageTemplate"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Yacht average price"
+  }
+}

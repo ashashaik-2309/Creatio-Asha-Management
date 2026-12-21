@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Yacht average price" />
+			<Item Name="Parameters.1fde1c49-d5f3-8432-65f8-67b105564528.Caption" Value="SQL text" />
+			<Item Name="Parameters.31b233bd-75a6-ab05-63e1-530e2fcef56f.Caption" Value="Average price" />
+		</Items>
+	</Group>
+</Resources>

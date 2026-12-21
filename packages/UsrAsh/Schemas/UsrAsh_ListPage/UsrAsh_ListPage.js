@@ -17,8 +17,17 @@ define("UsrAsh_ListPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEMA_
 				"operation": "merge",
 				"name": "FolderTree",
 				"values": {
-					"sourceSchemaName": "FolderTree",
 					"rootSchemaName": "UsrAsh"
+				}
+			},
+			{
+				"operation": "merge",
+				"name": "Filters",
+				"values": {
+					"layoutConfig": {
+						"alignSelf": "stretch",
+						"width": 32
+					}
 				}
 			},
 			{
@@ -33,18 +42,46 @@ define("UsrAsh_ListPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEMA_
 							"dataValueType": 1
 						},
 						{
-							"id": "c8689d78-80ba-4e71-8cf2-fa478e3be5bc",
-							"code": "PDS_CreatedOn",
-							"caption": "#ResourceString(PDS_CreatedOn)#",
-							"dataValueType": 7
-						},
-						{
-							"id": "fd4b3485-a46e-4219-b775-adef1210fe51",
-							"code": "PDS_CreatedBy",
-							"caption": "#ResourceString(PDS_CreatedBy)#",
+							"id": "3b1d6a52-7c4e-4f0a-9a51-1c2e8b7d4a01",
+							"code": "PDS_UsrAshStatus",
+							"caption": "Status",
 							"dataValueType": 10
 						},
-					]
+						{
+							"id": "6f2c9e14-2b7a-4c3d-8e5f-2d3f9c8e5b02",
+							"code": "PDS_UsrAshPrice",
+							"caption": "Price per day, USD",
+							"dataValueType": 32
+						},
+						{
+							"id": "9a4e7b36-5d1c-4e2f-b0a7-3e4fad9f6c03",
+							"code": "PDS_UsrAshManager",
+							"caption": "Manager",
+							"dataValueType": 10
+						}
+					],
+					"features": {
+						"header": {
+							"visible": true
+						},
+						"rows": {
+							"selection": {
+								"enable": false,
+								"multiple": false
+							}
+						},
+						"columns": {
+							"dragAndDrop": true,
+							"resizing": true,
+							"sorting": true,
+							"adding": false
+						},
+						"editable": {
+							"enable": false,
+							"itemsCreation": false,
+							"floatingEditPanel": false
+						}
+					}
 				}
 			},
 			{
@@ -88,6 +125,26 @@ define("UsrAsh_ListPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEMA_
 						"modelConfig": {
 							"path": "PDS.CreatedBy"
 						}
+					},
+					"PDS_UsrAshStatus": {
+					"modelConfig": {
+						"path": "PDS.UsrAshStatus"
+					}
+				},
+				"PDS_UsrAshPrice": {
+					"modelConfig": {
+						"path": "PDS.UsrAshPrice"
+					}
+				},
+				"PDS_UsrAshManager": {
+					"modelConfig": {
+						"path": "PDS.UsrAshManager"
+					}
+				},
+				"PDS_UsrAshTicketPrice": {
+						"modelConfig": {
+							"path": "PDS.UsrAshTicketPrice"
+						}
 					}
 				}
 			}
@@ -101,7 +158,30 @@ define("UsrAsh_ListPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEMA_
 					"config"
 				],
 				"values": {
-					"entitySchemaName": "UsrAsh"
+					"entitySchemaName": "UsrAsh",
+					"attributes": {
+						"UsrName": {
+							"path": "UsrName"
+						},
+						"CreatedOn": {
+							"path": "CreatedOn"
+						},
+						"CreatedBy": {
+							"path": "CreatedBy"
+						},
+						"UsrAshStatus": {
+						"path": "UsrAshStatus"
+					},
+					"UsrAshPrice": {
+						"path": "UsrAshPrice"
+					},
+					"UsrAshManager": {
+						"path": "UsrAshManager"
+					},
+					"UsrAshTicketPrice": {
+							"path": "UsrAshTicketPrice"
+						}
+					}
 				}
 			}
 		]/**SCHEMA_MODEL_CONFIG_DIFF*/,

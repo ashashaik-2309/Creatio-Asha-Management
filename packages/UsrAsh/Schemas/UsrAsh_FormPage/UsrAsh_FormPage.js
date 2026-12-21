@@ -1,4 +1,4 @@
-define("UsrAsh_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEMA_ARGS*/()/**SCHEMA_ARGS*/ {
+define("UsrAsh_FormPage", /**SCHEMA_DEPS*/["@creatio-devkit/common"]/**SCHEMA_DEPS*/, function/**SCHEMA_ARGS*/(sdk)/**SCHEMA_ARGS*/ {
 	return {
 		viewConfigDiff: /**SCHEMA_VIEW_CONFIG_DIFF*/[
 			{
@@ -36,6 +36,75 @@ define("UsrAsh_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEMA_
 						}
 					]
 				}
+			},
+			{
+				"operation": "insert",
+				"name": "Button_Actions",
+				"values": {
+					"type": "crt.Button",
+					"caption": "#ResourceString(Button_Actions_caption)#",
+					"iconPosition": "left-icon",
+					"icon": "actions-button-icon",
+					"menuItems": [],
+					"clickMode": "menu"
+				},
+				"parentName": "ActionButtonsContainer",
+				"propertyName": "items",
+				"index": 0
+			},
+			{
+				"operation": "insert",
+				"name": "MenuItem_df8a370",
+				"values": {
+					"type": "crt.MenuItem",
+					"caption": "#ResourceString(MenuItem_df8a370_caption)#",
+					"clicked": {
+						"request": "crt.RunBusinessProcessRequest",
+						"params": {
+							"processName": "UsrYachtAvgTicketPrice",
+							"processRunType": "ForTheSelectedPage",
+							"saveAtProcessStart": true,
+							"showNotification": true,
+							"recordIdProcessParameterName": "YachtId"
+						}
+					}
+				},
+				"parentName": "Button_Actions",
+				"propertyName": "menuItems",
+				"index": 0
+			},
+			{
+				"operation": "insert",
+				"name": "MenuItem_YachtService",
+				"values": {
+					"type": "crt.MenuItem",
+					"caption": "#ResourceString(MenuItem_YachtService_caption)#",
+					"icon": "send-test-email-icon",
+					"clicked": {
+						"request": "usr.RunWebServiceRequest"
+					}
+				},
+				"parentName": "Button_Actions",
+				"propertyName": "menuItems",
+				"index": 1
+			},
+			{
+				"operation": "insert",
+				"name": "PushMeButton",
+				"values": {
+					"type": "crt.Button",
+					"caption": "#ResourceString(PushMeButton_caption)#",
+					"color": "outline",
+					"iconPosition": "left-icon",
+					"icon": "copilot-rewrite-friendly-icon",
+					"clicked": {
+						"request": "usr.PushButtonRequest"
+					},
+					"clickMode": "default"
+				},
+				"parentName": "ActionButtonsContainer",
+				"propertyName": "items",
+				"index": 1
 			},
 			{
 				"operation": "insert",
@@ -325,6 +394,25 @@ define("UsrAsh_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEMA_
 			},
 			{
 				"operation": "insert",
+				"name": "CaptainEmail",
+				"values": {
+					"layoutConfig": {
+						"column": 1,
+						"colSpan": 1,
+						"row": 5,
+						"rowSpan": 1
+					},
+					"type": "crt.EmailInput",
+					"label": "Captain email",
+					"control": "$CaptainEmail",
+					"readonly": true
+				},
+				"parentName": "GeneralInfoTabContainer",
+				"propertyName": "items",
+				"index": 8
+			},
+			{
+				"operation": "insert",
 				"name": "Catergories",
 				"values": {
 					"type": "crt.MultiSelect",
@@ -358,11 +446,29 @@ define("UsrAsh_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEMA_
 					"PDS_UsrAshPrice_ffb7n34": {
 						"modelConfig": {
 							"path": "PDS.UsrAshPrice"
+						},
+						"validators": {
+							"MySuperValidator": {
+								"type": "usr.YTValidator",
+								"params": {
+									"settingCode": "UsrAshYachtMinPrice",
+									"message": "#ResourceString(PriceCannotBeLess)#"
+								}
+							}
 						}
 					},
 					"PDS_UsrAshLength_mbe52wk": {
 						"modelConfig": {
 							"path": "PDS.UsrAshLength"
+						},
+						"validators": {
+							"MySuperValidator": {
+								"type": "usr.YTValidator",
+								"params": {
+									"settingCode": "UsrYachtMinLength",
+									"message": "#ResourceString(LengthCannotBeLess)#"
+								}
+							}
 						}
 					},
 					"PDS_UsrAshCaptain_m8vrvb3": {
@@ -457,6 +563,11 @@ define("UsrAsh_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEMA_
 							"path": "PDS.UsrAshImage"
 						}
 					},
+					"CaptainEmail": {
+						"modelConfig": {
+							"path": "PDS.UsrAshCaptainEmail"
+						}
+					},
 					"DriveType_ValueDetails": {
 						"modelConfig": {
 							"path": "PDS.UsrAshDriveTypeDescription"
@@ -513,6 +624,10 @@ define("UsrAsh_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEMA_
 						"config": {
 							"entitySchemaName": "UsrAsh",
 							"attributes": {
+								"UsrAshCaptainEmail": {
+									"path": "UsrAshCaptain.Email",
+									"type": "ForwardReference"
+								},
 								"UsrAshDriveTypeDescription": {
 									"path": "UsrAshDriveType.Description",
 									"type": "ForwardReference"
@@ -528,8 +643,98 @@ define("UsrAsh_FormPage", /**SCHEMA_DEPS*/[]/**SCHEMA_DEPS*/, function/**SCHEMA_
 				}
 			}
 		]/**SCHEMA_MODEL_CONFIG_DIFF*/,
-		handlers: /**SCHEMA_HANDLERS*/[]/**SCHEMA_HANDLERS*/,
+		handlers: /**SCHEMA_HANDLERS*/[
+			{
+				request: "usr.PushButtonRequest",
+				/* Implementation of the custom query handler. */
+				handler: async (request, next) => {
+					console.log("Button works...");
+					Terrasoft.showInformation("My button was pressed.");
+					var price = await request.$context.PDS_UsrAshPrice_ffb7n34;
+					console.log("Price = " + price);
+					request.$context.PDS_UsrComment_nzoih6x = "comment from JS code!";
+					/* Call the next handler if it exists and return its result. */
+					return next?.handle(request);
+				}
+			},
+			{
+				request: "crt.HandleViewModelAttributeChangeRequest",
+				/* Runs whenever any field value on the page changes. */
+				handler: async (request, next) => {
+					if (request.attributeName === "PDS_UsrAshPrice_ffb7n34" && !request.silent) {
+						console.log("Price changed: " + request.value);
+						var price = await request.$context.PDS_UsrAshPrice_ffb7n34;
+						var passengers = await request.$context.PDS_UsrAshPassangerCount_une5xvw;
+						if (passengers > 0) {
+							request.$context.PDS_UsrAshTicketPrice_wd8tq92 = price / passengers;
+						}
+					}
+					return next?.handle(request);
+				}
+			},
+			{
+				request: "usr.RunWebServiceRequest",
+				/* Calls UsrYachtService to get the max price of afloat yachts with the same drive type. */
+				handler: async (request, next) => {
+					console.log("Run web service button works...");
+					/* Drive type is a lookup: read the object, then take its value (the Id). */
+					var driveTypeObject = await request.$context.PDS_UsrAshDriveType_1dtstql;
+					var driveTypeId = "";
+					if (driveTypeObject) {
+						driveTypeId = driveTypeObject.value;
+					}
+					/* Create an instance of the HTTP client from @creatio-devkit/common. */
+					const httpClientService = new sdk.HttpClientService();
+					/* Build the request URL: <base url>/rest/<service>/<method>. */
+					const baseUrl = Terrasoft.utils.uri.getConfigurationWebServiceBaseUrl();
+					const transferName = "rest";
+					const serviceName = "UsrYachtService";
+					const methodName = "GetMaxPriceByDriveTypeId";
+					const endpoint = Terrasoft.combinePath(baseUrl, transferName, serviceName, methodName);
+					/* Request parameters. */
+					var params = {
+						driveTypeId: driveTypeId
+					};
+					/* Send a POST HTTP request. The HTTP client converts the response from JSON to an object automatically. */
+					const response = await httpClientService.post(endpoint, params);
+					console.log("response max price = " + response.body.GetMaxPriceByDriveTypeIdResult);
+					/* Call the next handler if it exists and return its result. */
+					return next?.handle(request);
+				}
+			}
+		]/**SCHEMA_HANDLERS*/,
 		converters: /**SCHEMA_CONVERTERS*/{}/**SCHEMA_CONVERTERS*/,
-		validators: /**SCHEMA_VALIDATORS*/{}/**SCHEMA_VALIDATORS*/
+		validators: /**SCHEMA_VALIDATORS*/{
+			"usr.YTValidator": {
+                validator: function (config) {
+                    return async function (control) {
+                        let value = control.value;
+                        let setting = await new sdk.SysSettingsService().getByCode(config.settingCode);
+                        let minValue = setting.value;
+                        let valueIsCorrect = value >= minValue;
+                        var result;
+                        if (valueIsCorrect) {
+                            result = null;
+                        } else {
+                            result = {
+                                "usr.YTValidator": {
+                                    message: config.message
+                                }
+                            };
+                        }
+                        return result;
+                    };
+                },
+                params: [
+                    {
+                        name: "settingCode"
+                    },
+                    {
+                        name: "message"
+                    }
+                ],
+                async: true
+            }
+		}/**SCHEMA_VALIDATORS*/
 	};
 });
