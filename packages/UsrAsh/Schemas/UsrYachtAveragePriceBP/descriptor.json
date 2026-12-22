@@ -8,6 +8,7 @@
       "Name": "BaseMiniPageTemplate"
     },
     "ManagerName": "ClientUnitSchemaManager",
-    "Caption": "Yacht average price"
+    "Caption": "Yacht average price",
+    "DependsOn": []
   }
 }

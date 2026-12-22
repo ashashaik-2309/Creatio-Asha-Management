@@ -2,7 +2,6 @@
   "Properties": {
     "CreatedInVersion": "10.2.1167.0",
     "Group": "MiniPage",
-    "OptionalProperties": "{}",
     "SchemaType": "AngularSchema"
   }
 }

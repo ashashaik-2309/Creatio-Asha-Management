@@ -8,6 +8,7 @@
       "Name": "PageWithTabsFreedomTemplate"
     },
     "ManagerName": "ClientUnitSchemaManager",
-    "Caption": "Yacht form page"
+    "Caption": "Yacht form page",
+    "DependsOn": []
   }
 }

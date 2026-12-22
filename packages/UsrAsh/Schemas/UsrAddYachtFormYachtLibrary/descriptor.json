@@ -4,6 +4,7 @@
     "Name": "UsrAddYachtFormYachtLibrary",
     "ModifiedOnUtc": "\/Date(1797594398000)\/",
     "ManagerName": "ProcessSchemaManager",
-    "Caption": "Add yacht from yacht service"
+    "Caption": "Add yacht from yacht service",
+    "DependsOn": []
   }
 }

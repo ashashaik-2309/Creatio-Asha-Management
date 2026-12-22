@@ -4,6 +4,7 @@
     "Name": "UsrYachtAvgTicketPrice",
     "ModifiedOnUtc": "\/Date(1797493476000)\/",
     "ManagerName": "ProcessSchemaManager",
-    "Caption": "Yacht average ticket price"
+    "Caption": "Yacht average ticket price",
+    "DependsOn": []
   }
 }
