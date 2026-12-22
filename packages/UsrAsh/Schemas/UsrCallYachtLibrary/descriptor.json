@@ -4,6 +4,7 @@
     "Name": "UsrCallYachtLibrary",
     "ModifiedOnUtc": "\/Date(1797593831000)\/",
     "ManagerName": "ProcessSchemaManager",
-    "Caption": "Call yacht library service"
+    "Caption": "Call yacht library service",
+    "DependsOn": []
   }
 }
