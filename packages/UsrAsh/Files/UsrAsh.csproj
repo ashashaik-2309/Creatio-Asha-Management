@@ -482,6 +482,11 @@
 			<SpecificVersion>False</SpecificVersion>
 			<Private>False</Private>
 		</Reference>
+		<Reference Include="CrtGitIntegrationApp">
+			<HintPath>$(RelativePkgFolderPath)/CrtGitIntegrationApp/$(StandalonePackageAssemblyPath)/CrtGitIntegrationApp.dll</HintPath>
+			<SpecificVersion>False</SpecificVersion>
+			<Private>False</Private>
+		</Reference>
 		<Reference Include="CrtHTMLPageDesigner">
 			<HintPath>$(RelativePkgFolderPath)/CrtHTMLPageDesigner/$(StandalonePackageAssemblyPath)/CrtHTMLPageDesigner.dll</HintPath>
 			<SpecificVersion>False</SpecificVersion>
@@ -798,6 +803,7 @@
 		<Compile Remove="$(RelativePkgFolderPath)/UsrAsh/Schemas/UsrStatuses/UsrStatuses.cs" Condition="Exists('$(RelativePkgFolderPath)/UsrAsh/Schemas/UsrStatuses/UsrStatuses.cs')" />
 		<Compile Remove="$(RelativePkgFolderPath)/UsrAsh/Schemas/UsrTrafficLight/UsrTrafficLight.cs" Condition="Exists('$(RelativePkgFolderPath)/UsrAsh/Schemas/UsrTrafficLight/UsrTrafficLight.cs')" />
 		<Compile Remove="$(RelativePkgFolderPath)/UsrAsh/Schemas/UsrVwContactAgeDays/UsrVwContactAgeDays.cs" Condition="Exists('$(RelativePkgFolderPath)/UsrAsh/Schemas/UsrVwContactAgeDays/UsrVwContactAgeDays.cs')" />
+		<Compile Remove="$(RelativePkgFolderPath)/UsrAsh/Schemas/UsrYachtRental/UsrYachtRental.cs" Condition="Exists('$(RelativePkgFolderPath)/UsrAsh/Schemas/UsrYachtRental/UsrYachtRental.cs')" />
 	</ItemGroup>
 	<ItemGroup Label="3rd Party References"></ItemGroup>
 	<Target Name="Paths" BeforeTargets="BeforeCompile">

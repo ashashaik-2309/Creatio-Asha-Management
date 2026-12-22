@@ -3,6 +3,7 @@
 	<Group Type="String">
 		<Items>
 			<Item Name="Caption" Value="Yacht form page" />
+			<Item Name="LocalizableStrings.Button_3wsz75h_caption.Value" Value="Add 3 rentals" />
 			<Item Name="LocalizableStrings.Button_Actions_caption.Value" Value="Actions" />
 			<Item Name="LocalizableStrings.Catergories_label.Value" Value="Catergories" />
 			<Item Name="LocalizableStrings.LengthCannotBeLess.Value" Value="This yacht is too short" />

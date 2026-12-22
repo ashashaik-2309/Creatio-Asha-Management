@@ -429,6 +429,180 @@ define("UsrAsh_FormPage", /**SCHEMA_DEPS*/["@creatio-devkit/common"]/**SCHEMA_DE
 				"parentName": "GeneralInfoTab",
 				"propertyName": "items",
 				"index": 1
+			},
+			{
+				"operation": "insert",
+				"name": "RentalsTab",
+				"values": {
+					"type": "crt.TabContainer",
+					"items": [],
+					"caption": "Rentals",
+					"iconPosition": "only-text"
+				},
+				"parentName": "Tabs",
+				"propertyName": "items",
+				"index": 1
+			},
+			{
+				"operation": "insert",
+				"name": "YachtRentalsPanel",
+				"values": {
+					"type": "crt.ExpansionPanel",
+					"tools": [],
+					"items": [],
+					"title": "Yacht rentals",
+					"toggleType": "default",
+					"togglePosition": "before",
+					"expanded": true,
+					"labelColor": "auto",
+					"fullWidthHeader": false,
+					"titleWidth": 20,
+					"padding": {
+						"top": "small",
+						"bottom": "small",
+						"left": "none",
+						"right": "none"
+					}
+				},
+				"parentName": "RentalsTab",
+				"propertyName": "items",
+				"index": 0
+			},
+			{
+				"operation": "insert",
+				"name": "YachtRentalsAddButton",
+				"values": {
+					"type": "crt.Button",
+					"caption": "",
+					"icon": "add-button-icon",
+					"iconPosition": "only-icon",
+					"size": "medium",
+					"clickMode": "default",
+					"clicked": {
+						"request": "usr.AddYachtRentalRequest"
+					}
+				},
+				"parentName": "YachtRentalsPanel",
+				"propertyName": "tools",
+				"index": 0
+			},
+			{
+				"operation": "insert",
+				"name": "Button_3wsz75h",
+				"values": {
+					"type": "crt.Button",
+					"caption": "#ResourceString(Button_3wsz75h_caption)#",
+					"iconPosition": "only-text",
+					"clicked": {
+						"request": "crt.RunBusinessProcessRequest",
+						"params": {
+							"processName": "UsrAddYachtRentals",
+							"processRunType": "ForTheSelectedPage",
+							"saveAtProcessStart": true,
+							"showNotification": true,
+							"recordIdProcessParameterName": "YachtId"
+						}
+					},
+					"clickMode": "default"
+				},
+				"parentName": "YachtRentalsPanel",
+				"propertyName": "tools",
+				"index": 1
+			},
+			{
+				"operation": "insert",
+				"name": "YachtRentalsRefreshButton",
+				"values": {
+					"type": "crt.Button",
+					"caption": "",
+					"icon": "reload-button-icon",
+					"iconPosition": "only-icon",
+					"size": "medium",
+					"clickMode": "default",
+					"clicked": {
+						"request": "crt.LoadDataRequest",
+						"params": {
+							"config": {
+								"loadType": "reload"
+							},
+							"dataSourceName": "YachtRentalsGridDS"
+						}
+					}
+				},
+				"parentName": "YachtRentalsPanel",
+				"propertyName": "tools",
+				"index": 2
+			},
+			{
+				"operation": "insert",
+				"name": "YachtRentalsGrid",
+				"values": {
+					"type": "crt.DataGrid",
+					"layoutConfig": {
+						"colSpan": 2,
+						"column": 1,
+						"row": 1,
+						"rowSpan": 6
+					},
+					"features": {
+						"rows": {
+							"selection": {
+								"enable": true,
+								"multiple": true
+							}
+						},
+						"editable": {
+							"enable": false,
+							"itemsCreation": false,
+							"floatingEditPanel": false
+						}
+					},
+					"items": "$YachtRentalsGrid",
+					"primaryColumnName": "YachtRentalsGridDS_Id",
+					"columns": [
+						{
+							"id": "6f1c2b1e-0a41-4c55-9a51-1b2c3d4e5f01",
+							"code": "YachtRentalsGridDS_UsrRentalStart",
+							"caption": "Rental start",
+							"dataValueType": 7
+						},
+						{
+							"id": "6f1c2b1e-0a41-4c55-9a51-1b2c3d4e5f02",
+							"code": "YachtRentalsGridDS_UsrRentalEnd",
+							"caption": "Rental end",
+							"dataValueType": 7
+						},
+						{
+							"id": "6f1c2b1e-0a41-4c55-9a51-1b2c3d4e5f03",
+							"code": "YachtRentalsGridDS_UsrCustomer",
+							"caption": "Customer",
+							"dataValueType": 10
+						},
+						{
+							"id": "6f1c2b1e-0a41-4c55-9a51-1b2c3d4e5f04",
+							"code": "YachtRentalsGridDS_UsrManager",
+							"caption": "Manager",
+							"dataValueType": 10
+						},
+						{
+							"id": "6f1c2b1e-0a41-4c55-9a51-1b2c3d4e5f05",
+							"code": "YachtRentalsGridDS_UsrTotalPriceUSD",
+							"caption": "Total price, USD",
+							"dataValueType": 32
+						},
+						{
+							"id": "6f1c2b1e-0a41-4c55-9a51-1b2c3d4e5f06",
+							"code": "YachtRentalsGridDS_UsrComment",
+							"caption": "Comment",
+							"dataValueType": 28
+						}
+					],
+					"placeholder": false,
+					"fitContent": true
+				},
+				"parentName": "YachtRentalsPanel",
+				"propertyName": "items",
+				"index": 0
 			}
 		]/**SCHEMA_VIEW_CONFIG_DIFF*/,
 		viewModelConfigDiff: /**SCHEMA_VIEW_MODEL_CONFIG_DIFF*/[
@@ -454,6 +628,13 @@ define("UsrAsh_FormPage", /**SCHEMA_DEPS*/["@creatio-devkit/common"]/**SCHEMA_DE
 									"settingCode": "UsrAshYachtMinPrice",
 									"message": "#ResourceString(PriceCannotBeLess)#"
 								}
+							},
+							"PriceMaxValidator": {
+								"type": "usr.MaxValueValidator",
+								"params": {
+									"maxValue": 100000,
+									"message": "Price per day must be lower than 100000"
+								}
 							}
 						}
 					},
@@ -467,6 +648,13 @@ define("UsrAsh_FormPage", /**SCHEMA_DEPS*/["@creatio-devkit/common"]/**SCHEMA_DE
 								"params": {
 									"settingCode": "UsrYachtMinLength",
 									"message": "#ResourceString(LengthCannotBeLess)#"
+								}
+							},
+							"LengthMaxValidator": {
+								"type": "usr.MaxValueValidator",
+								"params": {
+									"maxValue": 5000,
+									"message": "Length must be shorter than 5000"
 								}
 							}
 						}
@@ -556,6 +744,11 @@ define("UsrAsh_FormPage", /**SCHEMA_DEPS*/["@creatio-devkit/common"]/**SCHEMA_DE
 					"PDS_UsrComment_nzoih6x": {
 						"modelConfig": {
 							"path": "PDS.UsrComment"
+						},
+						"validators": {
+							"required": {
+								"type": "crt.Required"
+							}
 						}
 					},
 					"PDS_UsrAshImage_b48wb95": {
@@ -590,6 +783,59 @@ define("UsrAsh_FormPage", /**SCHEMA_DEPS*/["@creatio-devkit/common"]/**SCHEMA_DE
 						"modelConfig": {
 							"path": "PDS.UsrAshTicketPrice"
 						}
+					},
+					"YachtRentalsGrid": {
+						"isCollection": true,
+						"modelConfig": {
+							"path": "YachtRentalsGridDS",
+							"sortingConfig": {
+								"default": [
+									{
+										"direction": "asc",
+										"columnName": "UsrRentalStart"
+									}
+								]
+							}
+						},
+						"viewModelConfig": {
+							"attributes": {
+								"YachtRentalsGridDS_UsrRentalStart": {
+									"modelConfig": {
+										"path": "YachtRentalsGridDS.UsrRentalStart"
+									}
+								},
+								"YachtRentalsGridDS_UsrRentalEnd": {
+									"modelConfig": {
+										"path": "YachtRentalsGridDS.UsrRentalEnd"
+									}
+								},
+								"YachtRentalsGridDS_UsrCustomer": {
+									"modelConfig": {
+										"path": "YachtRentalsGridDS.UsrCustomer"
+									}
+								},
+								"YachtRentalsGridDS_UsrManager": {
+									"modelConfig": {
+										"path": "YachtRentalsGridDS.UsrManager"
+									}
+								},
+								"YachtRentalsGridDS_UsrTotalPriceUSD": {
+									"modelConfig": {
+										"path": "YachtRentalsGridDS.UsrTotalPriceUSD"
+									}
+								},
+								"YachtRentalsGridDS_UsrComment": {
+									"modelConfig": {
+										"path": "YachtRentalsGridDS.UsrComment"
+									}
+								},
+								"YachtRentalsGridDS_Id": {
+									"modelConfig": {
+										"path": "YachtRentalsGridDS.Id"
+									}
+								}
+							}
+						}
 					}
 				}
 			},
@@ -610,7 +856,15 @@ define("UsrAsh_FormPage", /**SCHEMA_DEPS*/["@creatio-devkit/common"]/**SCHEMA_DE
 				"operation": "merge",
 				"path": [],
 				"values": {
-					"primaryDataSourceName": "PDS"
+					"primaryDataSourceName": "PDS",
+					"dependencies": {
+						"YachtRentalsGridDS": [
+							{
+								"attributePath": "UsrYacht",
+								"relationPath": "PDS.Id"
+							}
+						]
+					}
 				}
 			},
 			{
@@ -639,11 +893,73 @@ define("UsrAsh_FormPage", /**SCHEMA_DEPS*/["@creatio-devkit/common"]/**SCHEMA_DE
 							}
 						},
 						"scope": "page"
+					},
+					"YachtRentalsGridDS": {
+						"type": "crt.EntityDataSource",
+						"scope": "viewElement",
+						"config": {
+							"entitySchemaName": "UsrYachtRental",
+							"attributes": {
+								"UsrRentalStart": {
+									"path": "UsrRentalStart"
+								},
+								"UsrRentalEnd": {
+									"path": "UsrRentalEnd"
+								},
+								"UsrCustomer": {
+									"path": "UsrCustomer"
+								},
+								"UsrManager": {
+									"path": "UsrManager"
+								},
+								"UsrTotalPriceUSD": {
+									"path": "UsrTotalPriceUSD"
+								},
+								"UsrComment": {
+									"path": "UsrComment"
+								}
+							}
+						}
 					}
 				}
 			}
 		]/**SCHEMA_MODEL_CONFIG_DIFF*/,
 		handlers: /**SCHEMA_HANDLERS*/[
+			{
+				/* "+" on Yacht rentals: open the rental mini page as a centered popup, linked to this yacht. */
+				request: "usr.AddYachtRentalRequest",
+				handler: async (request, next) => {
+					const yachtId = await request.$context.Id;
+					await sdk.HandlerChainService.instance.process({
+						type: "crt.OpenPageRequest",
+						$context: request.$context,
+						schemaName: "UsrYachtRental_MiniPage",
+						modelInitConfigs: [{
+							action: "add",
+							defaultValues: [{ attributeName: "UsrYacht", value: yachtId }]
+						}],
+						scopes: [...(request.scopes || [])]
+					});
+					return next?.handle(request);
+				}
+			},
+			{
+				/* Opening an existing Yacht rental row: use the same centered mini page. */
+				request: "crt.UpdateRecordRequest",
+				handler: async (request, next) => {
+					if (request.entityName === "UsrYachtRental" || request.itemsAttributeName === "YachtRentalsGrid") {
+						await sdk.HandlerChainService.instance.process({
+							type: "crt.OpenPageRequest",
+							$context: request.$context,
+							schemaName: "UsrYachtRental_MiniPage",
+							modelInitConfigs: [{ action: "edit", recordId: request.recordId }],
+							scopes: [...(request.scopes || [])]
+						});
+						return;
+					}
+					return next?.handle(request);
+				}
+			},
 			{
 				request: "usr.PushButtonRequest",
 				/* Implementation of the custom query handler. */
@@ -661,12 +977,24 @@ define("UsrAsh_FormPage", /**SCHEMA_DEPS*/["@creatio-devkit/common"]/**SCHEMA_DE
 				request: "crt.HandleViewModelAttributeChangeRequest",
 				/* Runs whenever any field value on the page changes. */
 				handler: async (request, next) => {
-					if (request.attributeName === "PDS_UsrAshPrice_ffb7n34" && !request.silent) {
-						console.log("Price changed: " + request.value);
-						var price = await request.$context.PDS_UsrAshPrice_ffb7n34;
-						var passengers = await request.$context.PDS_UsrAshPassangerCount_une5xvw;
-						if (passengers > 0) {
-							request.$context.PDS_UsrAshTicketPrice_wd8tq92 = price / passengers;
+					if ((request.attributeName === "PDS_UsrAshPrice_ffb7n34" ||
+       request.attributeName === "PDS_UsrAshPassangerCount_une5xvw") && !request.silent) {
+      var price = await request.$context.PDS_UsrAshPrice_ffb7n34;
+      var passengers = await request.$context.PDS_UsrAshPassangerCount_une5xvw;
+      if (price && passengers > 0) {
+          request.$context.PDS_UsrAshTicketPrice_wd8tq92 = price / passengers;
+      } else {
+          request.$context.PDS_UsrAshTicketPrice_wd8tq92 = 0;   // no division by zero
+      }
+  }
+					if (request.attributeName === "PDS_UsrAshPrice_ffb7n34") {
+						let price = await request.$context.PDS_UsrAshPrice_ffb7n34;
+						let setting = await new sdk.SysSettingsService().getByCode("MinPriceToRequireYachtComment");
+						let minPrice = setting?.value ?? 0;
+						if (price > minPrice) {
+							request.$context.enableAttributeValidator("PDS_UsrComment_nzoih6x", "required");
+						} else {
+							request.$context.disableAttributeValidator("PDS_UsrComment_nzoih6x", "required");
 						}
 					}
 					return next?.handle(request);
@@ -734,7 +1062,34 @@ define("UsrAsh_FormPage", /**SCHEMA_DEPS*/["@creatio-devkit/common"]/**SCHEMA_DE
                     }
                 ],
                 async: true
-            }
-		}/**SCHEMA_VALIDATORS*/
+            },
+			 "usr.MaxValueValidator": {
+                  validator: function (config) {
+                      return function (control) {
+                          let value = control.value;
+                          if (value === null || value === undefined || value === "") {
+                              return null;
+                          }
+                          if (value < config.maxValue) {
+                              return null;
+                          }
+                          return {
+                              "usr.MaxValueValidator": {
+                                  message: config.message
+                              }
+                          };
+                      };
+                  },
+                  params: [
+                      {
+                          name: "maxValue"
+                      },
+                      {
+                          name: "message"
+                      }
+                  ],
+                  async: false
+              }
+          }/**SCHEMA_VALIDATORS*/
 	};
 });

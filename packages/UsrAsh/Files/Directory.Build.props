@@ -7,5 +7,6 @@
 		<Compile Include="$(PkgPath)/UsrAsh/Schemas/UsrStatuses/UsrStatuses.cs" Condition="Exists('$(PkgPath)/UsrAsh/Schemas/UsrStatuses/UsrStatuses.cs')" />
 		<Compile Include="$(PkgPath)/UsrAsh/Schemas/UsrTrafficLight/UsrTrafficLight.cs" Condition="Exists('$(PkgPath)/UsrAsh/Schemas/UsrTrafficLight/UsrTrafficLight.cs')" />
 		<Compile Include="$(PkgPath)/UsrAsh/Schemas/UsrVwContactAgeDays/UsrVwContactAgeDays.cs" Condition="Exists('$(PkgPath)/UsrAsh/Schemas/UsrVwContactAgeDays/UsrVwContactAgeDays.cs')" />
+		<Compile Include="$(PkgPath)/UsrAsh/Schemas/UsrYachtRental/UsrYachtRental.cs" Condition="Exists('$(PkgPath)/UsrAsh/Schemas/UsrYachtRental/UsrYachtRental.cs')" />
 	</ItemGroup>
 </Project>
