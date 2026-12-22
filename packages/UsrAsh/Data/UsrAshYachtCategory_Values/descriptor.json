@@ -1,35 +1,35 @@
-﻿{
-  "Descriptor": {
-    "UId": "fccda00e-34dc-4c51-8c91-868bd57e8d94",
-    "Name": "UsrAshYachtCategory_Values",
-    "ModifiedOnUtc": "\/Date(1797319826000)\/",
-    "InstallType": 0,
-    "Schema": {
-      "UId": "3e3c0d8d-a622-418c-8b20-49e836bc06a5",
-      "Name": "UsrAshYachtCategory"
-    },
-    "Columns": [
-      {
-        "ColumnUId": "2e52c915-fc3b-5e4a-b7b9-ed727fe719a4",
-        "IsForceUpdate": false,
-        "IsKey": false,
-        "ColumnName": "UsrAshColor",
-        "DataTypeValueUId": "dafb71f9-ee9f-4e0b-a4d7-37aa15987155"
-      },
-      {
-        "ColumnUId": "736c30a7-c0ec-4fa9-b034-2552b319b633",
-        "IsForceUpdate": false,
-        "IsKey": false,
-        "ColumnName": "Name",
-        "DataTypeValueUId": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
-      },
-      {
-        "ColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
-        "IsForceUpdate": false,
-        "IsKey": true,
-        "ColumnName": "Id",
-        "DataTypeValueUId": "23018567-a13c-4320-8687-fd6f9e3699bd"
-      }
-    ]
-  }
+{
+    "Descriptor":  {
+                       "UId":  "fccda00e-34dc-4c51-8c91-868bd57e8d94",
+                       "Name":  "UsrAshYachtCategory_Values",
+                       "ModifiedOnUtc":  "/Date(1797319826000)/",
+                       "InstallType":  0,
+                       "Schema":  {
+                                      "UId":  "3e3c0d8d-a622-418c-8b20-49e836bc06a5",
+                                      "Name":  "UsrAshYachtCategory"
+                                  },
+                       "Columns":  [
+                                       {
+                                           "ColumnUId":  "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+                                           "IsForceUpdate":  false,
+                                           "IsKey":  true,
+                                           "ColumnName":  "Id",
+                                           "DataTypeValueUId":  "23018567-a13c-4320-8687-fd6f9e3699bd"
+                                       },
+                                       {
+                                           "ColumnUId":  "736c30a7-c0ec-4fa9-b034-2552b319b633",
+                                           "IsForceUpdate":  true,
+                                           "IsKey":  false,
+                                           "ColumnName":  "Name",
+                                           "DataTypeValueUId":  "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+                                       },
+                                       {
+                                           "ColumnUId":  "2e52c915-fc3b-5e4a-b7b9-ed727fe719a4",
+                                           "IsForceUpdate":  true,
+                                           "IsKey":  false,
+                                           "ColumnName":  "UsrAshColor",
+                                           "DataTypeValueUId":  "dafb71f9-ee9f-4e0b-a4d7-37aa15987155"
+                                       }
+                                   ]
+                   }
 }

@@ -4,7 +4,6 @@
     "Name": "UsrYachtService",
     "ModifiedOnUtc": "\/Date(1797500449000)\/",
     "ManagerName": "SourceCodeSchemaManager",
-    "Caption": "Yacht Service",
-    "DependsOn": []
+    "Caption": "Yacht Service"
   }
 }

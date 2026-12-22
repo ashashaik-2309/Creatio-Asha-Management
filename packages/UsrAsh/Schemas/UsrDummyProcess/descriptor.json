@@ -4,7 +4,6 @@
     "Name": "UsrDummyProcess",
     "ModifiedOnUtc": "\/Date(1796900636000)\/",
     "ManagerName": "ProcessSchemaManager",
-    "Caption": "Dummy process",
-    "DependsOn": []
+    "Caption": "Dummy process"
   }
 }
