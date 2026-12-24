@@ -1,9 +1,9 @@
-﻿{
+{
   "Descriptor": {
     "UId": "20b4327a-47ee-4e61-80a3-bac2d1423ecb",
     "Name": "UsrAsh",
     "Type": 1,
-    "ModifiedOnUtc": "\/Date(1797316450000)\/",
+    "ModifiedOnUtc": "\/Date(1798087607000)\/",
     "Maintainer": "Customer",
     "ProjectPath": "Files/UsrAsh.csproj",
     "DependsOn": [
@@ -12,12 +12,6 @@
         "PackageVersion": "0.0.1",
         "Name": "CrtTemplateDesigner",
         "Type": 1
-      },
-      {
-        "UId": "cca94362-56e3-4d0a-b4bd-c2c26cbc1409",
-        "Name": "UsrAshMain",
-        "Type": 1,
-        "InstallBehavior": 1
       }
     ]
   }
