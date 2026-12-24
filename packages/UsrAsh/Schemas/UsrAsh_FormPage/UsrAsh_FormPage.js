@@ -1002,7 +1002,7 @@ define("UsrAsh_FormPage", /**SCHEMA_DEPS*/["@creatio-devkit/common"]/**SCHEMA_DE
 			},
 			{
 				request: "usr.RunWebServiceRequest",
-				/* Calls UsrYachtService to get the max price of afloat yachts with the same drive type. */
+				/* Calls UsrYachtService to get the average price of Operational yachts with the same drive type. */
 				handler: async (request, next) => {
 					console.log("Run web service button works...");
 					/* Drive type is a lookup: read the object, then take its value (the Id). */
@@ -1017,7 +1017,7 @@ define("UsrAsh_FormPage", /**SCHEMA_DEPS*/["@creatio-devkit/common"]/**SCHEMA_DE
 					const baseUrl = Terrasoft.utils.uri.getConfigurationWebServiceBaseUrl();
 					const transferName = "rest";
 					const serviceName = "UsrYachtService";
-					const methodName = "GetMaxPriceByDriveTypeId";
+					const methodName = "GetAvgPriceByDriveTypeId";
 					const endpoint = Terrasoft.combinePath(baseUrl, transferName, serviceName, methodName);
 					/* Request parameters. */
 					var params = {
@@ -1025,7 +1025,14 @@ define("UsrAsh_FormPage", /**SCHEMA_DEPS*/["@creatio-devkit/common"]/**SCHEMA_DE
 					};
 					/* Send a POST HTTP request. The HTTP client converts the response from JSON to an object automatically. */
 					const response = await httpClientService.post(endpoint, params);
-					console.log("response max price = " + response.body.GetMaxPriceByDriveTypeIdResult);
+					const avgPrice = response.body.GetAvgPriceByDriveTypeIdResult;
+					console.log("response avg price = " + avgPrice);
+					/* Show the result on screen: -1 means no drive type was selected. */
+					if (avgPrice === -1) {
+						Terrasoft.showInformation("Please select a Drive type first.");
+					} else {
+						Terrasoft.showInformation("Average price of Operational yachts with this drive type: " + avgPrice);
+					}
 					/* Call the next handler if it exists and return its result. */
 					return next?.handle(request);
 				}
