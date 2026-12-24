@@ -8,15 +8,15 @@
         },
         {
           "SchemaColumnUId": "9928edec-4272-425a-93bb-48743fee4b04",
-          "Value": "15-12-2026 04:10:05"
+          "Value": "\/Date(1797307805728+0530)\/"
         },
         {
           "SchemaColumnUId": "e80190a5-03b2-4095-90f7-a193a960adee",
-          "Value": "15-12-2026 04:10:05"
+          "Value": "\/Date(1797307805728+0530)\/"
         },
         {
           "SchemaColumnUId": "e86949e7-1ee6-4277-8e20-982a9c673fdb",
-          "Value": "False"
+          "Value": false
         }
       ]
     },
@@ -28,15 +28,15 @@
         },
         {
           "SchemaColumnUId": "9928edec-4272-425a-93bb-48743fee4b04",
-          "Value": "22-12-2026 06:26:19"
+          "Value": "\/Date(1797920779429+0530)\/"
         },
         {
           "SchemaColumnUId": "e80190a5-03b2-4095-90f7-a193a960adee",
-          "Value": "15-12-2026 04:10:22"
+          "Value": "\/Date(1797307822487+0530)\/"
         },
         {
           "SchemaColumnUId": "e86949e7-1ee6-4277-8e20-982a9c673fdb",
-          "Value": "False"
+          "Value": false
         }
       ]
     },
@@ -48,15 +48,15 @@
         },
         {
           "SchemaColumnUId": "9928edec-4272-425a-93bb-48743fee4b04",
-          "Value": "22-12-2026 06:21:33"
+          "Value": "\/Date(1797920493103+0530)\/"
         },
         {
           "SchemaColumnUId": "e80190a5-03b2-4095-90f7-a193a960adee",
-          "Value": "22-12-2026 06:21:33"
+          "Value": "\/Date(1797920493103+0530)\/"
         },
         {
           "SchemaColumnUId": "e86949e7-1ee6-4277-8e20-982a9c673fdb",
-          "Value": "False"
+          "Value": false
         }
       ]
     },
@@ -68,15 +68,15 @@
         },
         {
           "SchemaColumnUId": "9928edec-4272-425a-93bb-48743fee4b04",
-          "Value": "22-12-2026 06:21:56"
+          "Value": "\/Date(1797920516196+0530)\/"
         },
         {
           "SchemaColumnUId": "e80190a5-03b2-4095-90f7-a193a960adee",
-          "Value": "22-12-2026 06:21:56"
+          "Value": "\/Date(1797920516196+0530)\/"
         },
         {
           "SchemaColumnUId": "e86949e7-1ee6-4277-8e20-982a9c673fdb",
-          "Value": "True"
+          "Value": true
         }
       ]
     }
